@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  font-weight: 400; /* Default weight */
+  background-color: #f0f4fc;
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 12px; /* Width of the scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #4588e7; /* Track color */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ffa53b; /* Purple color for the scrollbar thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #f19328; /* Darker purple on hover */
+}
+
+/* Add this CSS to your global styles */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1s forwards;
+}
+
+.ReactQuill {
+  max-width: 100%; /* Ensures the editor doesn't exceed the container width */
+}
+
+/* Full Modal Background - ReadSpeak Yellow */
+.shepherd-tooltip {
+  background-color: #FFCC00 !important; /* Full Yellow Background */
+  color: #ffffff !important; /* White Text */
+  border-radius: 12px !important;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15) !important;
+  padding: 16px !important;
+  font-size: 16px !important;
+  text-align: center;
+}
+
+/* Header - Optional if you want a slight contrast */
+.shepherd-header {
+  background-color: #FFCC00 !important; /* Keep it Yellow */
+  color: #ffffff !important;
+  font-weight: bold;
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px 12px 0 0;
+}
+
+/* Next Button */
+.shepherd-button-primary {
+  background-color: #ffffff !important; /* White Button */
+  color: #FFCC00 !important; /* Yellow Text */
+  font-weight: bold !important;
+  border: 2px solid #ffffff !important;
+  border-radius: 8px;
+  padding: 8px 16px;
+}
+
+.shepherd-button-primary:hover {
+  background-color: #E6B800 !important; /* Slightly darker yellow */
+  color: #ffffff !important;
+}
+
+/* Close (X) Button */
+.shepherd-cancel-icon {
+  color: #ffffff !important; /* White */
+  font-size: 20px !important;
+}
